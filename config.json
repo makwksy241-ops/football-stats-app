@@ -1,0 +1,10 @@
+{
+  "announcement": "",
+  "maintenance": false,
+  "maintenanceMessage": "App is under maintenance. Please come back soon. / অ্যাপ মেরামত চলছে, একটু পরে আসো।",
+  "ads": {
+    "banner": true,
+    "big": true,
+    "rewarded": true
+  }
+}
